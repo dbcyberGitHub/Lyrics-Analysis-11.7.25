@@ -1,0 +1,120 @@
+================================================================================
+TOOL PREDICTIVE ANALYSIS: 'AUGMENT THE FLESH'
+================================================================================
+
+PREDICTED APPROACH
+--------------------------------------------------------------------------------
+Title: Augment the Flesh
+
+Primary Interpretation: Transhumanism meets Spiritual Transcendence
+
+Reasoning:
+  • Tool historically merges physical and metaphysical
+  • Body-as-vessel metaphor is recurring theme
+  • Technology seen as tool for consciousness expansion
+  • Likely explores boundary between human and enhanced
+
+Emotional Trajectory: Contemplative to transcendent (Fear Inoculum pattern)
+Probable Narrative: Journey from limitation → augmentation → integration → transcendence
+
+
+================================================================================
+THEMATIC FRAMEWORK
+--------------------------------------------------------------------------------
+Primary Theme: Body/Technology Interface
+
+Relevant Category Frequencies:
+  body_anatomical: 185 occurrences
+  transformation: 35 occurrences
+  technology_mechanical: 4 occurrences
+  spiritual_consciousness: 116 occurrences
+
+Based on thematic patterns, Tool would likely explore augmentation as both physical transformation and consciousness expansion, not purely mechanical.
+
+
+================================================================================
+TOP RECURRING PHRASES (Bigrams)
+--------------------------------------------------------------------------------
+  hey hey: 122
+  don t: 104
+  i m: 93
+  you re: 82
+  learn to: 77
+  to swim: 74
+  t you: 69
+  swim learn: 69
+  i ve: 56
+  it s: 53
+  let go: 48
+  go let: 47
+  can t: 46
+  won t: 41
+  want to: 39
+  dr love: 39
+  it all: 38
+  i am: 37
+  this is: 37
+  what you: 36
+  i can: 34
+  i know: 33
+  and i: 32
+  you are: 31
+  to be: 30
+  i want: 30
+  ve been: 29
+  life feeds: 29
+  feeds on: 29
+  if you: 28
+
+================================================================================
+TOP RECURRING PHRASES (Trigrams)
+--------------------------------------------------------------------------------
+  hey hey hey: 114
+  learn to swim: 74
+  swim learn to: 68
+  to swim learn: 64
+  don t you: 49
+  let go let: 46
+  go let go: 46
+  life feeds on: 29
+  lie cheat and: 27
+  cheat and steal: 27
+  you lie cheat: 25
+  you look so: 24
+  look so precious: 24
+  feeds on life: 24
+  why don t: 21
+  on life feeds: 21
+  won t you: 20
+  la la la: 20
+  and steal you: 20
+  steal you lie: 20
+
+================================================================================
+THEMATIC CATEGORY FREQUENCIES (Total Corpus)
+--------------------------------------------------------------------------------
+  body_anatomical: 185
+  perception_sight: 157
+  spiritual_consciousness: 116
+  integration_unity: 113
+  destruction_decay: 49
+  emotion_peace: 48
+  duality_conflict: 39
+  transformation: 35
+  containment_boundary: 19
+  emotion_fear: 15
+  emotion_anger: 7
+  technology_mechanical: 4
+
+================================================================================
+STRUCTURAL PREDICTIONS
+--------------------------------------------------------------------------------
+  Title Repetition Likelihood: 47.1%
+  Likely to Repeat Title in Lyrics: False
+  Predicted POV: First person (based on modern Tool style)
+  Predicted Length: 10+ minutes (consistent with Fear Inoculum era)
+  Predicted Structure: Extended build, minimal traditional verse/chorus
+
+================================================================================
+END REPORT
+================================================================================

@@ -1,0 +1,6 @@
+lyricsgenius
+matplotlib
+networkx
+wordcloud
+numpy
+seaborn

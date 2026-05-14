@@ -1,0 +1,4204 @@
+{
+  "metadata": {
+    "generated": "2025-11-07T16:36:35.496484",
+    "total_songs_analyzed": 68,
+    "target_song": "Augment the Flesh"
+  },
+  "bigrams_trigrams": {
+    "top_bigrams": [
+      [
+        "hey hey",
+        122
+      ],
+      [
+        "don t",
+        104
+      ],
+      [
+        "i m",
+        93
+      ],
+      [
+        "you re",
+        82
+      ],
+      [
+        "learn to",
+        77
+      ],
+      [
+        "to swim",
+        74
+      ],
+      [
+        "t you",
+        69
+      ],
+      [
+        "swim learn",
+        69
+      ],
+      [
+        "i ve",
+        56
+      ],
+      [
+        "it s",
+        53
+      ],
+      [
+        "let go",
+        48
+      ],
+      [
+        "go let",
+        47
+      ],
+      [
+        "can t",
+        46
+      ],
+      [
+        "won t",
+        41
+      ],
+      [
+        "want to",
+        39
+      ],
+      [
+        "dr love",
+        39
+      ],
+      [
+        "it all",
+        38
+      ],
+      [
+        "i am",
+        37
+      ],
+      [
+        "this is",
+        37
+      ],
+      [
+        "what you",
+        36
+      ],
+      [
+        "i can",
+        34
+      ],
+      [
+        "i know",
+        33
+      ],
+      [
+        "and i",
+        32
+      ],
+      [
+        "you are",
+        31
+      ],
+      [
+        "to be",
+        30
+      ],
+      [
+        "i want",
+        30
+      ],
+      [
+        "ve been",
+        29
+      ],
+      [
+        "life feeds",
+        29
+      ],
+      [
+        "feeds on",
+        29
+      ],
+      [
+        "if you",
+        28
+      ],
+      [
+        "take it",
+        28
+      ],
+      [
+        "to me",
+        27
+      ],
+      [
+        "lie cheat",
+        27
+      ],
+      [
+        "cheat and",
+        27
+      ],
+      [
+        "and steal",
+        27
+      ],
+      [
+        "the way",
+        26
+      ],
+      [
+        "you i",
+        26
+      ],
+      [
+        "t know",
+        25
+      ],
+      [
+        "you lie",
+        25
+      ],
+      [
+        "like a",
+        24
+      ],
+      [
+        "if i",
+        24
+      ],
+      [
+        "you look",
+        24
+      ],
+      [
+        "look so",
+        24
+      ],
+      [
+        "so precious",
+        24
+      ],
+      [
+        "la la",
+        24
+      ],
+      [
+        "on life",
+        24
+      ],
+      [
+        "i hope",
+        23
+      ],
+      [
+        "in my",
+        22
+      ],
+      [
+        "you to",
+        22
+      ],
+      [
+        "you can",
+        22
+      ]
+    ],
+    "top_trigrams": [
+      [
+        "hey hey hey",
+        114
+      ],
+      [
+        "learn to swim",
+        74
+      ],
+      [
+        "swim learn to",
+        68
+      ],
+      [
+        "to swim learn",
+        64
+      ],
+      [
+        "don t you",
+        49
+      ],
+      [
+        "let go let",
+        46
+      ],
+      [
+        "go let go",
+        46
+      ],
+      [
+        "life feeds on",
+        29
+      ],
+      [
+        "lie cheat and",
+        27
+      ],
+      [
+        "cheat and steal",
+        27
+      ],
+      [
+        "you lie cheat",
+        25
+      ],
+      [
+        "you look so",
+        24
+      ],
+      [
+        "look so precious",
+        24
+      ],
+      [
+        "feeds on life",
+        24
+      ],
+      [
+        "why don t",
+        21
+      ],
+      [
+        "on life feeds",
+        21
+      ],
+      [
+        "won t you",
+        20
+      ],
+      [
+        "la la la",
+        20
+      ],
+      [
+        "and steal you",
+        20
+      ],
+      [
+        "steal you lie",
+        20
+      ],
+      [
+        "i don t",
+        19
+      ],
+      [
+        "calling dr love",
+        19
+      ],
+      [
+        "i ve been",
+        17
+      ],
+      [
+        "pushing and shoving",
+        17
+      ],
+      [
+        "i ve got",
+        16
+      ],
+      [
+        "this is necessary",
+        16
+      ],
+      [
+        "i know you",
+        16
+      ],
+      [
+        "they call me",
+        16
+      ],
+      [
+        "call me dr",
+        16
+      ],
+      [
+        "me dr love",
+        16
+      ]
+    ],
+    "total_bigrams": 8109,
+    "total_trigrams": 10929
+  },
+  "thematic_categories": {
+    "category_totals": {
+      "body_anatomical": 185,
+      "perception_sight": 157,
+      "spiritual_consciousness": 116,
+      "integration_unity": 113,
+      "destruction_decay": 49,
+      "emotion_peace": 48,
+      "duality_conflict": 39,
+      "transformation": 35,
+      "containment_boundary": 19,
+      "emotion_fear": 15,
+      "emotion_anger": 7,
+      "technology_mechanical": 4
+    },
+    "category_details": {
+      "body_anatomical": {
+        "skin": 8,
+        "muscle": 1,
+        "finger": 16,
+        "body": 15,
+        "hands": 15,
+        "eye": 33,
+        "fingers": 1,
+        "eyes": 35,
+        "arms": 4,
+        "hand": 15,
+        "heart": 6,
+        "brain": 1,
+        "blood": 23,
+        "flesh": 10,
+        "bone": 1,
+        "arm": 1
+      },
+      "transformation": {
+        "change": 20,
+        "metamorphosis": 1,
+        "grow": 2,
+        "spiral": 8,
+        "shed": 1,
+        "becoming": 2,
+        "ascend": 1
+      },
+      "destruction_decay": {
+        "die": 18,
+        "dead": 17,
+        "crumble": 1,
+        "death": 4,
+        "break": 3,
+        "destroy": 1,
+        "dying": 4,
+        "rot": 1
+      },
+      "integration_unity": {
+        "join": 4,
+        "one": 87,
+        "connected": 3,
+        "together": 6,
+        "blend": 2,
+        "whole": 11
+      },
+      "duality_conflict": {
+        "two": 20,
+        "split": 1,
+        "divide": 10,
+        "war": 3,
+        "fight": 3,
+        "battle": 1,
+        "conflict": 1
+      },
+      "perception_sight": {
+        "see": 61,
+        "looking": 6,
+        "watch": 37,
+        "witness": 2,
+        "look": 33,
+        "view": 1,
+        "seeing": 1,
+        "blind": 16
+      },
+      "emotion_fear": {
+        "fear": 11,
+        "afraid": 1,
+        "dread": 1,
+        "terror": 2
+      },
+      "emotion_anger": {
+        "hate": 2,
+        "hostile": 2,
+        "hatred": 2,
+        "rage": 1
+      },
+      "spiritual_consciousness": {
+        "mind": 26,
+        "light": 37,
+        "spirit": 7,
+        "divine": 2,
+        "breath": 5,
+        "holy": 21,
+        "soul": 14,
+        "pneuma": 2,
+        "consciousness": 2
+      },
+      "emotion_peace": {
+        "still": 30,
+        "peace": 5,
+        "calm": 11,
+        "rest": 2
+      },
+      "containment_boundary": {
+        "temple": 1,
+        "vessel": 2,
+        "bound": 12,
+        "prison": 1,
+        "wall": 3
+      },
+      "technology_mechanical": {
+        "forge": 2,
+        "build": 1,
+        "tool": 1
+      }
+    },
+    "category_songs": {
+      "body_anatomical": {
+        "skin": [
+          {
+            "title": "Forty Six & 2",
+            "count": 2
+          },
+          {
+            "title": "Lateralus",
+            "count": 1
+          },
+          {
+            "title": "H.",
+            "count": 1
+          },
+          {
+            "title": "Cold and Ugly",
+            "count": 3
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 1
+          }
+        ],
+        "muscle": [
+          {
+            "title": "Forty Six & 2",
+            "count": 1
+          }
+        ],
+        "finger": [
+          {
+            "title": "Sober",
+            "count": 2
+          },
+          {
+            "title": "The Pot",
+            "count": 3
+          },
+          {
+            "title": "Schism",
+            "count": 1
+          },
+          {
+            "title": "Stinkfist",
+            "count": 1
+          },
+          {
+            "title": "Hooker with a Penis",
+            "count": 4
+          },
+          {
+            "title": "Eulogy",
+            "count": 1
+          },
+          {
+            "title": "Pushit",
+            "count": 1
+          },
+          {
+            "title": "Sober (Album Version)",
+            "count": 2
+          },
+          {
+            "title": "Stinkfist Live",
+            "count": 1
+          }
+        ],
+        "body": [
+          {
+            "title": "Lateralus",
+            "count": 2
+          },
+          {
+            "title": "Parabola",
+            "count": 9
+          },
+          {
+            "title": "Descending",
+            "count": 1
+          },
+          {
+            "title": "​Jimmy",
+            "count": 1
+          },
+          {
+            "title": "Parabol",
+            "count": 2
+          }
+        ],
+        "hands": [
+          {
+            "title": "Ænema",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex",
+            "count": 3
+          },
+          {
+            "title": "Vicarious",
+            "count": 1
+          },
+          {
+            "title": "Pushit",
+            "count": 1
+          },
+          {
+            "title": "Wings For Marie, Pt. 1",
+            "count": 1
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 3
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 3
+          },
+          {
+            "title": "Ænema [Demo]",
+            "count": 1
+          }
+        ],
+        "eye": [
+          {
+            "title": "The Pot",
+            "count": 7
+          },
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 2
+          },
+          {
+            "title": "Right in Two",
+            "count": 1
+          },
+          {
+            "title": "Vicarious",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 21
+          },
+          {
+            "title": "7empest",
+            "count": 1
+          }
+        ],
+        "fingers": [
+          {
+            "title": "The Pot",
+            "count": 1
+          }
+        ],
+        "eyes": [
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 2
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 4
+          },
+          {
+            "title": "Prison Sex",
+            "count": 2
+          },
+          {
+            "title": "Pneuma",
+            "count": 1
+          },
+          {
+            "title": "Invincible",
+            "count": 2
+          },
+          {
+            "title": "Third Eye",
+            "count": 2
+          },
+          {
+            "title": "H.",
+            "count": 2
+          },
+          {
+            "title": "Jambi",
+            "count": 3
+          },
+          {
+            "title": "Wings For Marie, Pt. 1",
+            "count": 1
+          },
+          {
+            "title": "Opiate",
+            "count": 4
+          },
+          {
+            "title": "Opiate² (Squared)",
+            "count": 3
+          },
+          {
+            "title": "L.A. Municipal Court",
+            "count": 2
+          },
+          {
+            "title": "Cold and Ugly",
+            "count": 3
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 2
+          }
+        ],
+        "arms": [
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 1
+          },
+          {
+            "title": "Descending",
+            "count": 3
+          }
+        ],
+        "hand": [
+          {
+            "title": "Stinkfist",
+            "count": 2
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 1
+          },
+          {
+            "title": "Opiate",
+            "count": 4
+          },
+          {
+            "title": "Opiate² (Squared)",
+            "count": 4
+          },
+          {
+            "title": "Ænema [Demo]",
+            "count": 1
+          },
+          {
+            "title": "Stinkfist Live",
+            "count": 2
+          }
+        ],
+        "heart": [
+          {
+            "title": "Rosetta Stoned",
+            "count": 2
+          },
+          {
+            "title": "H.",
+            "count": 2
+          },
+          {
+            "title": "Eulogy",
+            "count": 1
+          },
+          {
+            "title": "Message to Harry Manback II",
+            "count": 1
+          }
+        ],
+        "brain": [
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          }
+        ],
+        "blood": [
+          {
+            "title": "Right in Two",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex",
+            "count": 3
+          },
+          {
+            "title": "Vicarious",
+            "count": 4
+          },
+          {
+            "title": "H.",
+            "count": 2
+          },
+          {
+            "title": "The Patient",
+            "count": 2
+          },
+          {
+            "title": "Ticks & Leeches",
+            "count": 4
+          },
+          {
+            "title": "Intolerance",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 3
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 3
+          }
+        ],
+        "flesh": [
+          {
+            "title": "Prison Sex",
+            "count": 2
+          },
+          {
+            "title": "Pneuma",
+            "count": 3
+          },
+          {
+            "title": "Jambi",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 2
+          }
+        ],
+        "bone": [
+          {
+            "title": "Eulogy",
+            "count": 1
+          }
+        ],
+        "arm": [
+          {
+            "title": "Opiate",
+            "count": 1
+          }
+        ]
+      },
+      "transformation": {
+        "change": [
+          {
+            "title": "Forty Six & 2",
+            "count": 3
+          },
+          {
+            "title": "Ænema",
+            "count": 1
+          },
+          {
+            "title": "Stinkfist",
+            "count": 2
+          },
+          {
+            "title": "Disposition",
+            "count": 12
+          },
+          {
+            "title": "Stinkfist Live",
+            "count": 2
+          }
+        ],
+        "metamorphosis": [
+          {
+            "title": "Forty Six & 2",
+            "count": 1
+          }
+        ],
+        "grow": [
+          {
+            "title": "Forty Six & 2",
+            "count": 1
+          },
+          {
+            "title": "Schism",
+            "count": 1
+          }
+        ],
+        "spiral": [
+          {
+            "title": "Lateralus",
+            "count": 8
+          }
+        ],
+        "shed": [
+          {
+            "title": "The Pot",
+            "count": 1
+          }
+        ],
+        "becoming": [
+          {
+            "title": "Pneuma",
+            "count": 2
+          }
+        ],
+        "ascend": [
+          {
+            "title": "Eulogy",
+            "count": 1
+          }
+        ]
+      },
+      "destruction_decay": {
+        "die": [
+          {
+            "title": "Forty Six & 2",
+            "count": 2
+          },
+          {
+            "title": "Vicarious",
+            "count": 3
+          },
+          {
+            "title": "H.",
+            "count": 1
+          },
+          {
+            "title": "Eulogy",
+            "count": 5
+          },
+          {
+            "title": "Die Eier von Satan",
+            "count": 2
+          },
+          {
+            "title": "Message to Harry Manback",
+            "count": 2
+          },
+          {
+            "title": "Undertow",
+            "count": 1
+          },
+          {
+            "title": "Part of Me",
+            "count": 1
+          },
+          {
+            "title": "Ænema [Demo]",
+            "count": 1
+          }
+        ],
+        "dead": [
+          {
+            "title": "The Pot",
+            "count": 1
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 4
+          },
+          {
+            "title": "7empest",
+            "count": 1
+          },
+          {
+            "title": "​Jimmy",
+            "count": 2
+          },
+          {
+            "title": "Bottom",
+            "count": 9
+          }
+        ],
+        "crumble": [
+          {
+            "title": "Schism",
+            "count": 1
+          }
+        ],
+        "death": [
+          {
+            "title": "Vicarious",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 1
+          },
+          {
+            "title": "Revolution",
+            "count": 2
+          }
+        ],
+        "break": [
+          {
+            "title": "Reflection",
+            "count": 1
+          },
+          {
+            "title": "Flood",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 1
+          }
+        ],
+        "destroy": [
+          {
+            "title": "Bottom",
+            "count": 1
+          }
+        ],
+        "dying": [
+          {
+            "title": "Message to Harry Manback",
+            "count": 1
+          },
+          {
+            "title": "4°",
+            "count": 1
+          },
+          {
+            "title": "No Quarter",
+            "count": 2
+          }
+        ],
+        "rot": [
+          {
+            "title": "Intolerance",
+            "count": 1
+          }
+        ]
+      },
+      "integration_unity": {
+        "join": [
+          {
+            "title": "Forty Six & 2",
+            "count": 4
+          }
+        ],
+        "one": [
+          {
+            "title": "Lateralus",
+            "count": 2
+          },
+          {
+            "title": "Ænema",
+            "count": 1
+          },
+          {
+            "title": "The Pot",
+            "count": 1
+          },
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 4
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 6
+          },
+          {
+            "title": "Right in Two",
+            "count": 3
+          },
+          {
+            "title": "The Grudge",
+            "count": 2
+          },
+          {
+            "title": "Hooker with a Penis",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex",
+            "count": 2
+          },
+          {
+            "title": "Pneuma",
+            "count": 10
+          },
+          {
+            "title": "Vicarious",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 2
+          },
+          {
+            "title": "Eulogy",
+            "count": 2
+          },
+          {
+            "title": "Jambi",
+            "count": 5
+          },
+          {
+            "title": "Descending",
+            "count": 1
+          },
+          {
+            "title": "Reflection",
+            "count": 2
+          },
+          {
+            "title": "Wings For Marie, Pt. 1",
+            "count": 2
+          },
+          {
+            "title": "​Jimmy",
+            "count": 3
+          },
+          {
+            "title": "Parabol",
+            "count": 2
+          },
+          {
+            "title": "Bottom",
+            "count": 2
+          },
+          {
+            "title": "Opiate",
+            "count": 1
+          },
+          {
+            "title": "Message to Harry Manback",
+            "count": 3
+          },
+          {
+            "title": "Culling Voices",
+            "count": 1
+          },
+          {
+            "title": "4°",
+            "count": 1
+          },
+          {
+            "title": "Disgustipated",
+            "count": 2
+          },
+          {
+            "title": "Intolerance",
+            "count": 2
+          },
+          {
+            "title": "Swamp Song",
+            "count": 3
+          },
+          {
+            "title": "Intension",
+            "count": 1
+          },
+          {
+            "title": "No Quarter",
+            "count": 6
+          },
+          {
+            "title": "Part of Me",
+            "count": 3
+          },
+          {
+            "title": "Demon Cleaner",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 2
+          },
+          {
+            "title": "Calling Dr. Love",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 3
+          },
+          {
+            "title": "Ænema [Demo]",
+            "count": 1
+          }
+        ],
+        "connected": [
+          {
+            "title": "Lateralus",
+            "count": 1
+          },
+          {
+            "title": "H.",
+            "count": 2
+          }
+        ],
+        "together": [
+          {
+            "title": "Schism",
+            "count": 1
+          },
+          {
+            "title": "Stinkfist",
+            "count": 2
+          },
+          {
+            "title": "​Jimmy",
+            "count": 1
+          },
+          {
+            "title": "Stinkfist Live",
+            "count": 2
+          }
+        ],
+        "blend": [
+          {
+            "title": "Stinkfist",
+            "count": 1
+          },
+          {
+            "title": "Stinkfist Live",
+            "count": 1
+          }
+        ],
+        "whole": [
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex",
+            "count": 2
+          },
+          {
+            "title": "Vicarious",
+            "count": 3
+          },
+          {
+            "title": "Faaip de Oiad",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 2
+          }
+        ]
+      },
+      "duality_conflict": {
+        "two": [
+          {
+            "title": "Forty Six & 2",
+            "count": 2
+          },
+          {
+            "title": "Schism",
+            "count": 1
+          },
+          {
+            "title": "Right in Two",
+            "count": 12
+          },
+          {
+            "title": "Eulogy",
+            "count": 1
+          },
+          {
+            "title": "Jambi",
+            "count": 2
+          },
+          {
+            "title": "Undertow",
+            "count": 1
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          }
+        ],
+        "split": [
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          }
+        ],
+        "divide": [
+          {
+            "title": "Right in Two",
+            "count": 9
+          },
+          {
+            "title": "Jambi",
+            "count": 1
+          }
+        ],
+        "war": [
+          {
+            "title": "Right in Two",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 2
+          }
+        ],
+        "fight": [
+          {
+            "title": "Right in Two",
+            "count": 3
+          }
+        ],
+        "battle": [
+          {
+            "title": "Invincible",
+            "count": 1
+          }
+        ],
+        "conflict": [
+          {
+            "title": "To the icicle",
+            "count": 1
+          }
+        ]
+      },
+      "perception_sight": {
+        "see": [
+          {
+            "title": "Forty Six & 2",
+            "count": 1
+          },
+          {
+            "title": "Lateralus",
+            "count": 4
+          },
+          {
+            "title": "Ænema",
+            "count": 7
+          },
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 3
+          },
+          {
+            "title": "Fear Inoculum",
+            "count": 1
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 6
+          },
+          {
+            "title": "The Grudge",
+            "count": 1
+          },
+          {
+            "title": "Hooker with a Penis",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 6
+          },
+          {
+            "title": "Eulogy",
+            "count": 1
+          },
+          {
+            "title": "Pushit",
+            "count": 2
+          },
+          {
+            "title": "The Patient",
+            "count": 2
+          },
+          {
+            "title": "Wings For Marie, Pt. 1",
+            "count": 4
+          },
+          {
+            "title": "​Jimmy",
+            "count": 3
+          },
+          {
+            "title": "Bottom",
+            "count": 2
+          },
+          {
+            "title": "Message to Harry Manback",
+            "count": 1
+          },
+          {
+            "title": "Disgustipated",
+            "count": 3
+          },
+          {
+            "title": "Intolerance",
+            "count": 1
+          },
+          {
+            "title": "Crawl Away",
+            "count": 3
+          },
+          {
+            "title": "Revolution",
+            "count": 2
+          },
+          {
+            "title": "Ænema [Demo]",
+            "count": 6
+          },
+          {
+            "title": "To the icicle",
+            "count": 1
+          }
+        ],
+        "looking": [
+          {
+            "title": "Forty Six & 2",
+            "count": 1
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          },
+          {
+            "title": "Eulogy",
+            "count": 1
+          },
+          {
+            "title": "Bottom",
+            "count": 1
+          },
+          {
+            "title": "Maynard’s Dick",
+            "count": 2
+          }
+        ],
+        "watch": [
+          {
+            "title": "Lateralus",
+            "count": 2
+          },
+          {
+            "title": "Ænema",
+            "count": 3
+          },
+          {
+            "title": "Schism",
+            "count": 1
+          },
+          {
+            "title": "Vicarious",
+            "count": 2
+          },
+          {
+            "title": "Third Eye",
+            "count": 4
+          },
+          {
+            "title": "Swamp Song",
+            "count": 8
+          },
+          {
+            "title": "Disposition",
+            "count": 14
+          },
+          {
+            "title": "Ænema [Demo]",
+            "count": 3
+          }
+        ],
+        "witness": [
+          {
+            "title": "Lateralus",
+            "count": 1
+          },
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 1
+          }
+        ],
+        "look": [
+          {
+            "title": "Lateralus",
+            "count": 1
+          },
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex",
+            "count": 8
+          },
+          {
+            "title": "Vicarious",
+            "count": 1
+          },
+          {
+            "title": "H.",
+            "count": 2
+          },
+          {
+            "title": "7empest",
+            "count": 1
+          },
+          {
+            "title": "​Jimmy",
+            "count": 1
+          },
+          {
+            "title": "Lost Keys (Blame Hofmann)",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 8
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 8
+          }
+        ],
+        "view": [
+          {
+            "title": "Jambi",
+            "count": 1
+          }
+        ],
+        "seeing": [
+          {
+            "title": "Pushit",
+            "count": 1
+          }
+        ],
+        "blind": [
+          {
+            "title": "Reflection",
+            "count": 1
+          },
+          {
+            "title": "Opiate",
+            "count": 8
+          },
+          {
+            "title": "Opiate² (Squared)",
+            "count": 7
+          }
+        ]
+      },
+      "emotion_fear": {
+        "fear": [
+          {
+            "title": "Forty Six & 2",
+            "count": 1
+          },
+          {
+            "title": "Fear Inoculum",
+            "count": 4
+          },
+          {
+            "title": "H.",
+            "count": 2
+          },
+          {
+            "title": "Pushit",
+            "count": 1
+          },
+          {
+            "title": "Bottom",
+            "count": 2
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          }
+        ],
+        "afraid": [
+          {
+            "title": "Eulogy",
+            "count": 1
+          }
+        ],
+        "dread": [
+          {
+            "title": "Descending",
+            "count": 1
+          }
+        ],
+        "terror": [
+          {
+            "title": "Disgustipated",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 1
+          }
+        ]
+      },
+      "emotion_anger": {
+        "hate": [
+          {
+            "title": "Forty Six & 2",
+            "count": 1
+          },
+          {
+            "title": "H.",
+            "count": 1
+          }
+        ],
+        "hostile": [
+          {
+            "title": "Vicarious",
+            "count": 1
+          },
+          {
+            "title": "Intolerance",
+            "count": 1
+          }
+        ],
+        "hatred": [
+          {
+            "title": "Bottom",
+            "count": 2
+          }
+        ],
+        "rage": [
+          {
+            "title": "Demon Cleaner",
+            "count": 1
+          }
+        ]
+      },
+      "spiritual_consciousness": {
+        "mind": [
+          {
+            "title": "Lateralus",
+            "count": 2
+          },
+          {
+            "title": "The Pot",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 1
+          },
+          {
+            "title": "H.",
+            "count": 3
+          },
+          {
+            "title": "Jambi",
+            "count": 1
+          },
+          {
+            "title": "Pushit",
+            "count": 1
+          },
+          {
+            "title": "Reflection",
+            "count": 1
+          },
+          {
+            "title": "Ticks & Leeches",
+            "count": 3
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 1
+          },
+          {
+            "title": "Spasm",
+            "count": 5
+          },
+          {
+            "title": "To the icicle",
+            "count": 3
+          }
+        ],
+        "light": [
+          {
+            "title": "Schism",
+            "count": 1
+          },
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 4
+          },
+          {
+            "title": "Fear Inoculum",
+            "count": 2
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          },
+          {
+            "title": "Right in Two",
+            "count": 1
+          },
+          {
+            "title": "The Grudge",
+            "count": 1
+          },
+          {
+            "title": "Pneuma",
+            "count": 2
+          },
+          {
+            "title": "Jambi",
+            "count": 1
+          },
+          {
+            "title": "Reflection",
+            "count": 4
+          },
+          {
+            "title": "Wings For Marie, Pt. 1",
+            "count": 2
+          },
+          {
+            "title": "​Jimmy",
+            "count": 6
+          },
+          {
+            "title": "Opiate",
+            "count": 4
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          },
+          {
+            "title": "Intension",
+            "count": 2
+          },
+          {
+            "title": "No Quarter",
+            "count": 2
+          },
+          {
+            "title": "Opiate² (Squared)",
+            "count": 3
+          }
+        ],
+        "spirit": [
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 1
+          },
+          {
+            "title": "Pneuma",
+            "count": 5
+          },
+          {
+            "title": "Wings For Marie, Pt. 1",
+            "count": 1
+          }
+        ],
+        "divine": [
+          {
+            "title": "10,000 Days (Wings, Pt. 2)",
+            "count": 1
+          },
+          {
+            "title": "Flood",
+            "count": 1
+          }
+        ],
+        "breath": [
+          {
+            "title": "Fear Inoculum",
+            "count": 1
+          },
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          },
+          {
+            "title": "Pneuma",
+            "count": 3
+          }
+        ],
+        "holy": [
+          {
+            "title": "Rosetta Stoned",
+            "count": 7
+          },
+          {
+            "title": "Parabola",
+            "count": 5
+          },
+          {
+            "title": "Right in Two",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 1
+          },
+          {
+            "title": "Opiate",
+            "count": 2
+          },
+          {
+            "title": "Opiate² (Squared)",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 1
+          }
+        ],
+        "soul": [
+          {
+            "title": "Hooker with a Penis",
+            "count": 2
+          },
+          {
+            "title": "Invincible",
+            "count": 1
+          },
+          {
+            "title": "​Jimmy",
+            "count": 1
+          },
+          {
+            "title": "Bottom",
+            "count": 2
+          },
+          {
+            "title": "Opiate",
+            "count": 2
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          },
+          {
+            "title": "Opiate² (Squared)",
+            "count": 2
+          },
+          {
+            "title": "Cold and Ugly",
+            "count": 2
+          },
+          {
+            "title": "To the icicle",
+            "count": 1
+          }
+        ],
+        "pneuma": [
+          {
+            "title": "Pneuma",
+            "count": 2
+          }
+        ],
+        "consciousness": [
+          {
+            "title": "Third Eye",
+            "count": 1
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          }
+        ]
+      },
+      "emotion_peace": {
+        "still": [
+          {
+            "title": "Lateralus",
+            "count": 1
+          },
+          {
+            "title": "Ænema",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex",
+            "count": 2
+          },
+          {
+            "title": "H.",
+            "count": 2
+          },
+          {
+            "title": "Pushit",
+            "count": 6
+          },
+          {
+            "title": "The Patient",
+            "count": 9
+          },
+          {
+            "title": "​Jimmy",
+            "count": 1
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          },
+          {
+            "title": "Swamp Song",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 2
+          },
+          {
+            "title": "To the icicle",
+            "count": 1
+          }
+        ],
+        "peace": [
+          {
+            "title": "Prison Sex",
+            "count": 1
+          },
+          {
+            "title": "Jambi",
+            "count": 1
+          },
+          {
+            "title": "Pushit",
+            "count": 1
+          },
+          {
+            "title": "Reflection",
+            "count": 1
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 1
+          }
+        ],
+        "calm": [
+          {
+            "title": "7empest",
+            "count": 10
+          },
+          {
+            "title": "4°",
+            "count": 1
+          }
+        ],
+        "rest": [
+          {
+            "title": "Pushit",
+            "count": 1
+          },
+          {
+            "title": "Disgustipated",
+            "count": 1
+          }
+        ]
+      },
+      "containment_boundary": {
+        "temple": [
+          {
+            "title": "Schism",
+            "count": 1
+          }
+        ],
+        "vessel": [
+          {
+            "title": "Rosetta Stoned",
+            "count": 1
+          },
+          {
+            "title": "Third Eye",
+            "count": 1
+          }
+        ],
+        "bound": [
+          {
+            "title": "Right in Two",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex",
+            "count": 2
+          },
+          {
+            "title": "Pneuma",
+            "count": 4
+          },
+          {
+            "title": "Prison Sex (Radio Edit)",
+            "count": 2
+          },
+          {
+            "title": "Prison Sex (extended live)",
+            "count": 2
+          }
+        ],
+        "prison": [
+          {
+            "title": "The Grudge",
+            "count": 1
+          }
+        ],
+        "wall": [
+          {
+            "title": "Cold and Ugly",
+            "count": 3
+          }
+        ]
+      },
+      "technology_mechanical": {
+        "forge": [
+          {
+            "title": "Right in Two",
+            "count": 1
+          },
+          {
+            "title": "Intension",
+            "count": 1
+          }
+        ],
+        "build": [
+          {
+            "title": "Ænema [Demo]",
+            "count": 1
+          }
+        ],
+        "tool": [
+          {
+            "title": "To the icicle",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "cooccurrence": {
+    "cooccurrence_network": {
+      "join": [
+        [
+          "join",
+          4
+        ]
+      ],
+      "hate": [
+        [
+          "fear",
+          1
+        ]
+      ],
+      "fear": [
+        [
+          "light",
+          4
+        ],
+        [
+          "fear",
+          4
+        ],
+        [
+          "breath",
+          3
+        ],
+        [
+          "look",
+          2
+        ],
+        [
+          "eyes",
+          2
+        ],
+        [
+          "dead",
+          2
+        ],
+        [
+          "hate",
+          1
+        ],
+        [
+          "terror",
+          1
+        ]
+      ],
+      "body": [
+        [
+          "body",
+          8
+        ],
+        [
+          "mind",
+          2
+        ],
+        [
+          "dread",
+          1
+        ],
+        [
+          "light",
+          1
+        ]
+      ],
+      "mind": [
+        [
+          "mind",
+          10
+        ],
+        [
+          "peace",
+          4
+        ],
+        [
+          "hands",
+          3
+        ],
+        [
+          "bound",
+          3
+        ],
+        [
+          "body",
+          2
+        ],
+        [
+          "shed",
+          1
+        ],
+        [
+          "connected",
+          1
+        ],
+        [
+          "one",
+          1
+        ],
+        [
+          "rest",
+          1
+        ]
+      ],
+      "spiral": [
+        [
+          "spiral",
+          10
+        ],
+        [
+          "still",
+          1
+        ],
+        [
+          "one",
+          1
+        ]
+      ],
+      "still": [
+        [
+          "still",
+          12
+        ],
+        [
+          "blood",
+          2
+        ],
+        [
+          "spiral",
+          1
+        ]
+      ],
+      "one": [
+        [
+          "one",
+          20
+        ],
+        [
+          "breath",
+          6
+        ],
+        [
+          "bound",
+          3
+        ],
+        [
+          "whole",
+          3
+        ],
+        [
+          "holy",
+          3
+        ],
+        [
+          "two",
+          3
+        ],
+        [
+          "light",
+          3
+        ],
+        [
+          "divide",
+          2
+        ],
+        [
+          "peace",
+          2
+        ],
+        [
+          "becoming",
+          2
+        ],
+        [
+          "eyes",
+          2
+        ],
+        [
+          "spiral",
+          1
+        ],
+        [
+          "split",
+          1
+        ],
+        [
+          "prison",
+          1
+        ],
+        [
+          "flesh",
+          1
+        ],
+        [
+          "pneuma",
+          1
+        ],
+        [
+          "consciousness",
+          1
+        ],
+        [
+          "mind",
+          1
+        ],
+        [
+          "see",
+          1
+        ],
+        [
+          "soul",
+          1
+        ]
+      ],
+      "watch": [
+        [
+          "change",
+          29
+        ],
+        [
+          "watch",
+          24
+        ],
+        [
+          "die",
+          2
+        ],
+        [
+          "finger",
+          1
+        ],
+        [
+          "temple",
+          1
+        ],
+        [
+          "see",
+          1
+        ]
+      ],
+      "finger": [
+        [
+          "eye",
+          1
+        ],
+        [
+          "watch",
+          1
+        ],
+        [
+          "heart",
+          1
+        ],
+        [
+          "rest",
+          1
+        ]
+      ],
+      "eye": [
+        [
+          "eye",
+          38
+        ],
+        [
+          "look",
+          4
+        ],
+        [
+          "finger",
+          1
+        ],
+        [
+          "see",
+          1
+        ],
+        [
+          "dead",
+          1
+        ]
+      ],
+      "shed": [
+        [
+          "mind",
+          1
+        ]
+      ],
+      "temple": [
+        [
+          "watch",
+          1
+        ]
+      ],
+      "crumble": [
+        [
+          "grow",
+          1
+        ]
+      ],
+      "grow": [
+        [
+          "crumble",
+          1
+        ]
+      ],
+      "divine": [
+        [
+          "light",
+          1
+        ]
+      ],
+      "light": [
+        [
+          "blind",
+          9
+        ],
+        [
+          "eyes",
+          8
+        ],
+        [
+          "see",
+          4
+        ],
+        [
+          "fear",
+          4
+        ],
+        [
+          "one",
+          3
+        ],
+        [
+          "light",
+          2
+        ],
+        [
+          "divine",
+          1
+        ],
+        [
+          "breath",
+          1
+        ],
+        [
+          "blood",
+          1
+        ],
+        [
+          "spirit",
+          1
+        ],
+        [
+          "soul",
+          1
+        ],
+        [
+          "body",
+          1
+        ],
+        [
+          "together",
+          1
+        ],
+        [
+          "consciousness",
+          1
+        ]
+      ],
+      "witness": [
+        [
+          "eyes",
+          1
+        ]
+      ],
+      "eyes": [
+        [
+          "light",
+          8
+        ],
+        [
+          "blind",
+          7
+        ],
+        [
+          "look",
+          5
+        ],
+        [
+          "eyes",
+          4
+        ],
+        [
+          "wall",
+          3
+        ],
+        [
+          "one",
+          2
+        ],
+        [
+          "fear",
+          2
+        ],
+        [
+          "witness",
+          1
+        ],
+        [
+          "vessel",
+          1
+        ]
+      ],
+      "see": [
+        [
+          "light",
+          4
+        ],
+        [
+          "heart",
+          2
+        ],
+        [
+          "see",
+          2
+        ],
+        [
+          "dead",
+          1
+        ],
+        [
+          "eye",
+          1
+        ],
+        [
+          "one",
+          1
+        ],
+        [
+          "looking",
+          1
+        ],
+        [
+          "two",
+          1
+        ],
+        [
+          "rot",
+          1
+        ],
+        [
+          "hand",
+          1
+        ],
+        [
+          "watch",
+          1
+        ]
+      ],
+      "look": [
+        [
+          "look",
+          32
+        ],
+        [
+          "eyes",
+          5
+        ],
+        [
+          "eye",
+          4
+        ],
+        [
+          "fear",
+          2
+        ],
+        [
+          "dead",
+          1
+        ]
+      ],
+      "breath": [
+        [
+          "one",
+          6
+        ],
+        [
+          "fear",
+          3
+        ],
+        [
+          "light",
+          1
+        ]
+      ],
+      "hand": [
+        [
+          "holy",
+          8
+        ],
+        [
+          "hand",
+          8
+        ],
+        [
+          "change",
+          2
+        ],
+        [
+          "see",
+          1
+        ]
+      ],
+      "change": [
+        [
+          "watch",
+          29
+        ],
+        [
+          "change",
+          18
+        ],
+        [
+          "hand",
+          2
+        ]
+      ],
+      "split": [
+        [
+          "one",
+          1
+        ]
+      ],
+      "holy": [
+        [
+          "holy",
+          16
+        ],
+        [
+          "hand",
+          8
+        ],
+        [
+          "one",
+          3
+        ],
+        [
+          "peace",
+          2
+        ]
+      ],
+      "heart": [
+        [
+          "see",
+          2
+        ],
+        [
+          "finger",
+          1
+        ]
+      ],
+      "dead": [
+        [
+          "dead",
+          20
+        ],
+        [
+          "fear",
+          2
+        ],
+        [
+          "hatred",
+          2
+        ],
+        [
+          "see",
+          1
+        ],
+        [
+          "brain",
+          1
+        ],
+        [
+          "look",
+          1
+        ],
+        [
+          "eye",
+          1
+        ]
+      ],
+      "brain": [
+        [
+          "dead",
+          1
+        ]
+      ],
+      "bound": [
+        [
+          "hands",
+          6
+        ],
+        [
+          "spirit",
+          5
+        ],
+        [
+          "one",
+          3
+        ],
+        [
+          "mind",
+          3
+        ],
+        [
+          "divide",
+          2
+        ],
+        [
+          "flesh",
+          2
+        ]
+      ],
+      "divide": [
+        [
+          "two",
+          14
+        ],
+        [
+          "one",
+          2
+        ],
+        [
+          "bound",
+          2
+        ],
+        [
+          "war",
+          1
+        ]
+      ],
+      "two": [
+        [
+          "divide",
+          14
+        ],
+        [
+          "two",
+          6
+        ],
+        [
+          "one",
+          3
+        ],
+        [
+          "fight",
+          1
+        ],
+        [
+          "see",
+          1
+        ]
+      ],
+      "fight": [
+        [
+          "two",
+          1
+        ],
+        [
+          "blood",
+          1
+        ]
+      ],
+      "blood": [
+        [
+          "flesh",
+          6
+        ],
+        [
+          "blood",
+          4
+        ],
+        [
+          "hands",
+          3
+        ],
+        [
+          "still",
+          2
+        ],
+        [
+          "fight",
+          1
+        ],
+        [
+          "light",
+          1
+        ]
+      ],
+      "war": [
+        [
+          "divide",
+          1
+        ]
+      ],
+      "prison": [
+        [
+          "one",
+          1
+        ]
+      ],
+      "hands": [
+        [
+          "bound",
+          6
+        ],
+        [
+          "mind",
+          3
+        ],
+        [
+          "blood",
+          3
+        ],
+        [
+          "peace",
+          2
+        ],
+        [
+          "die",
+          1
+        ]
+      ],
+      "whole": [
+        [
+          "one",
+          3
+        ]
+      ],
+      "flesh": [
+        [
+          "blood",
+          6
+        ],
+        [
+          "spirit",
+          3
+        ],
+        [
+          "bound",
+          2
+        ],
+        [
+          "one",
+          1
+        ],
+        [
+          "pneuma",
+          1
+        ]
+      ],
+      "peace": [
+        [
+          "mind",
+          4
+        ],
+        [
+          "one",
+          2
+        ],
+        [
+          "holy",
+          2
+        ],
+        [
+          "hands",
+          2
+        ]
+      ],
+      "spirit": [
+        [
+          "spirit",
+          12
+        ],
+        [
+          "bound",
+          5
+        ],
+        [
+          "flesh",
+          3
+        ],
+        [
+          "light",
+          1
+        ]
+      ],
+      "pneuma": [
+        [
+          "flesh",
+          1
+        ],
+        [
+          "one",
+          1
+        ],
+        [
+          "becoming",
+          1
+        ]
+      ],
+      "becoming": [
+        [
+          "one",
+          2
+        ],
+        [
+          "pneuma",
+          1
+        ]
+      ],
+      "die": [
+        [
+          "watch",
+          2
+        ],
+        [
+          "hands",
+          1
+        ],
+        [
+          "afraid",
+          1
+        ],
+        [
+          "ascend",
+          1
+        ]
+      ],
+      "consciousness": [
+        [
+          "one",
+          1
+        ],
+        [
+          "light",
+          1
+        ]
+      ],
+      "vessel": [
+        [
+          "eyes",
+          1
+        ]
+      ],
+      "connected": [
+        [
+          "mind",
+          1
+        ]
+      ],
+      "afraid": [
+        [
+          "die",
+          1
+        ]
+      ],
+      "ascend": [
+        [
+          "die",
+          1
+        ]
+      ],
+      "calm": [
+        [
+          "calm",
+          12
+        ]
+      ],
+      "arms": [
+        [
+          "dread",
+          1
+        ]
+      ],
+      "dread": [
+        [
+          "arms",
+          1
+        ],
+        [
+          "body",
+          1
+        ]
+      ],
+      "rest": [
+        [
+          "finger",
+          1
+        ],
+        [
+          "mind",
+          1
+        ]
+      ],
+      "soul": [
+        [
+          "light",
+          1
+        ],
+        [
+          "one",
+          1
+        ],
+        [
+          "skin",
+          1
+        ]
+      ],
+      "together": [
+        [
+          "light",
+          1
+        ]
+      ],
+      "looking": [
+        [
+          "see",
+          1
+        ]
+      ],
+      "hatred": [
+        [
+          "dead",
+          2
+        ]
+      ],
+      "blind": [
+        [
+          "light",
+          9
+        ],
+        [
+          "eyes",
+          7
+        ]
+      ],
+      "dying": [
+        [
+          "one",
+          1
+        ]
+      ],
+      "terror": [
+        [
+          "fear",
+          1
+        ],
+        [
+          "one",
+          1
+        ]
+      ],
+      "rot": [
+        [
+          "see",
+          1
+        ]
+      ],
+      "wall": [
+        [
+          "eyes",
+          3
+        ]
+      ],
+      "skin": [
+        [
+          "soul",
+          1
+        ]
+      ]
+    }
+  },
+  "title_patterns": {
+    "title_details": [
+      {
+        "title": "Forty Six & 2",
+        "title_words": [
+          "forty",
+          "six"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "forty",
+            "count": 2
+          },
+          {
+            "word": "six",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Sober",
+        "title_words": [
+          "sober"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "sober",
+            "count": 3
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Lateralus",
+        "title_words": [
+          "lateralus"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Ænema",
+        "title_words": [],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "The Pot",
+        "title_words": [
+          "the",
+          "pot"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "the",
+            "count": 11
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Schism",
+        "title_words": [
+          "schism"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "10,000 Days (Wings, Pt. 2)",
+        "title_words": [
+          "days",
+          "wings",
+          "pt"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "days",
+            "count": 1
+          },
+          {
+            "word": "wings",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Fear Inoculum",
+        "title_words": [
+          "fear",
+          "inoculum"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "fear",
+            "count": 4
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Stinkfist",
+        "title_words": [
+          "stinkfist"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Rosetta Stoned",
+        "title_words": [
+          "rosetta",
+          "stoned"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Parabola",
+        "title_words": [
+          "parabola"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Right in Two",
+        "title_words": [
+          "right",
+          "in",
+          "two"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "right",
+            "count": 12
+          },
+          {
+            "word": "in",
+            "count": 13
+          },
+          {
+            "word": "two",
+            "count": 12
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "The Grudge",
+        "title_words": [
+          "the",
+          "grudge"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "the",
+            "count": 13
+          },
+          {
+            "word": "grudge",
+            "count": 3
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Hooker with a Penis",
+        "title_words": [
+          "hooker",
+          "with",
+          "a",
+          "penis"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "a",
+            "count": 5
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Prison Sex",
+        "title_words": [
+          "prison",
+          "sex"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Pneuma",
+        "title_words": [
+          "pneuma"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "pneuma",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Vicarious",
+        "title_words": [
+          "vicarious"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Invincible",
+        "title_words": [
+          "invincible"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "invincible",
+            "count": 1
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Third Eye",
+        "title_words": [
+          "third",
+          "eye"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "third",
+            "count": 14
+          },
+          {
+            "word": "eye",
+            "count": 21
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "H.",
+        "title_words": [
+          "h"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Eulogy",
+        "title_words": [
+          "eulogy"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "eulogy",
+            "count": 1
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Jambi",
+        "title_words": [
+          "jambi"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "7empest",
+        "title_words": [],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Descending",
+        "title_words": [
+          "descending"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Pushit",
+        "title_words": [
+          "pushit"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "The Patient",
+        "title_words": [
+          "the",
+          "patient"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "the",
+            "count": 2
+          },
+          {
+            "word": "patient",
+            "count": 4
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Reflection",
+        "title_words": [
+          "reflection"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Wings For Marie, Pt. 1",
+        "title_words": [
+          "wings",
+          "for",
+          "marie",
+          "pt"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "for",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "​Jimmy",
+        "title_words": [
+          "jimmy"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Die Eier von Satan",
+        "title_words": [
+          "die",
+          "eier",
+          "von",
+          "satan"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "die",
+            "count": 2
+          },
+          {
+            "word": "eier",
+            "count": 4
+          },
+          {
+            "word": "von",
+            "count": 1
+          },
+          {
+            "word": "satan",
+            "count": 1
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Parabol",
+        "title_words": [
+          "parabol"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Bottom",
+        "title_words": [
+          "bottom"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "bottom",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Opiate",
+        "title_words": [
+          "opiate"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Message to Harry Manback",
+        "title_words": [
+          "message",
+          "to",
+          "harry",
+          "manback"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "to",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Culling Voices",
+        "title_words": [
+          "culling",
+          "voices"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "voices",
+            "count": 1
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Ticks & Leeches",
+        "title_words": [
+          "ticks",
+          "leeches"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "4°",
+        "title_words": [],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Undertow",
+        "title_words": [
+          "undertow"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "undertow",
+            "count": 4
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Disgustipated",
+        "title_words": [
+          "disgustipated"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Intolerance",
+        "title_words": [
+          "intolerance"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Lost Keys (Blame Hofmann)",
+        "title_words": [
+          "lost",
+          "keys",
+          "blame",
+          "hofmann"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Faaip de Oiad",
+        "title_words": [
+          "faaip",
+          "de",
+          "oiad"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Swamp Song",
+        "title_words": [
+          "swamp",
+          "song"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Disposition",
+        "title_words": [
+          "disposition"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Maynard’s Dick",
+        "title_words": [
+          "maynard",
+          "s",
+          "dick"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "maynard",
+            "count": 12
+          },
+          {
+            "word": "s",
+            "count": 15
+          },
+          {
+            "word": "dick",
+            "count": 12
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Intension",
+        "title_words": [
+          "intension"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Flood",
+        "title_words": [
+          "flood"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Crawl Away",
+        "title_words": [
+          "crawl",
+          "away"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "away",
+            "count": 8
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Legion Inoculant",
+        "title_words": [
+          "legion",
+          "inoculant"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "No Quarter",
+        "title_words": [
+          "no",
+          "quarter"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "no",
+            "count": 11
+          },
+          {
+            "word": "quarter",
+            "count": 5
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Hush",
+        "title_words": [
+          "hush"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Sweat",
+        "title_words": [
+          "sweat"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Part of Me",
+        "title_words": [
+          "part",
+          "of",
+          "me"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "part",
+            "count": 10
+          },
+          {
+            "word": "of",
+            "count": 10
+          },
+          {
+            "word": "me",
+            "count": 12
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Opiate² (Squared)",
+        "title_words": [
+          "squared"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Message to Harry Manback II",
+        "title_words": [
+          "message",
+          "to",
+          "harry",
+          "manback",
+          "ii"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "to",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "L.A. Municipal Court",
+        "title_words": [
+          "l",
+          "a",
+          "municipal",
+          "court"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "a",
+            "count": 27
+          },
+          {
+            "word": "municipal",
+            "count": 3
+          },
+          {
+            "word": "court",
+            "count": 7
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Sober (Album Version)",
+        "title_words": [
+          "sober",
+          "album",
+          "version"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "sober",
+            "count": 3
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Demon Cleaner",
+        "title_words": [
+          "demon",
+          "cleaner"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "demon",
+            "count": 3
+          },
+          {
+            "word": "cleaner",
+            "count": 4
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Jerk-Off",
+        "title_words": [
+          "jerk",
+          "off"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "jerk",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Cold and Ugly",
+        "title_words": [
+          "cold",
+          "and",
+          "ugly"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "cold",
+            "count": 3
+          },
+          {
+            "word": "and",
+            "count": 16
+          },
+          {
+            "word": "ugly",
+            "count": 3
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Prison Sex (Radio Edit)",
+        "title_words": [
+          "prison",
+          "sex",
+          "radio",
+          "edit"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Calling Dr. Love",
+        "title_words": [
+          "calling",
+          "dr",
+          "love"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "calling",
+            "count": 19
+          },
+          {
+            "word": "dr",
+            "count": 39
+          },
+          {
+            "word": "love",
+            "count": 49
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Prison Sex (extended live)",
+        "title_words": [
+          "prison",
+          "sex",
+          "extended",
+          "live"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Revolution",
+        "title_words": [
+          "revolution"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "revolution",
+            "count": 1
+          }
+        ],
+        "title_repetition": true
+      },
+      {
+        "title": "Ænema [Demo]",
+        "title_words": [
+          "demo"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Spasm",
+        "title_words": [
+          "spasm"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "Stinkfist Live",
+        "title_words": [
+          "stinkfist",
+          "live"
+        ],
+        "title_in_lyrics": [],
+        "title_repetition": false
+      },
+      {
+        "title": "To the icicle",
+        "title_words": [
+          "to",
+          "the",
+          "icicle"
+        ],
+        "title_in_lyrics": [
+          {
+            "word": "to",
+            "count": 5
+          },
+          {
+            "word": "the",
+            "count": 14
+          },
+          {
+            "word": "icicle",
+            "count": 2
+          }
+        ],
+        "title_repetition": true
+      }
+    ],
+    "titles_with_repetition": 32,
+    "repetition_rate": 47.05882352941176,
+    "total_songs": 68
+  },
+  "album_evolution": {
+    "album_statistics": {
+      "Ænima": {
+        "songs": [
+          "Forty Six & 2",
+          "Ænema",
+          "Stinkfist",
+          "Hooker with a Penis",
+          "Third Eye",
+          "H.",
+          "Eulogy",
+          "Pushit",
+          "​Jimmy",
+          "Die Eier von Satan",
+          "Message to Harry Manback"
+        ],
+        "total_words": 3655,
+        "unique_words": null,
+        "avg_word_count": 332.27272727272725,
+        "thematic_presence": {
+          "body_anatomical": 48,
+          "transformation": 9,
+          "destruction_decay": 16,
+          "integration_unity": 23,
+          "duality_conflict": 5,
+          "perception_sight": 35,
+          "emotion_fear": 5,
+          "emotion_anger": 2,
+          "emotion_peace": 12,
+          "spiritual_consciousness": 16,
+          "containment_boundary": 1
+        },
+        "unique_word_count": 814
+      },
+      "Undertow": {
+        "songs": [
+          "Sober",
+          "Prison Sex",
+          "Bottom",
+          "4°",
+          "Undertow",
+          "Disgustipated",
+          "Intolerance",
+          "Swamp Song",
+          "Flood",
+          "Crawl Away"
+        ],
+        "total_words": 3278,
+        "unique_words": null,
+        "avg_word_count": 327.8,
+        "thematic_presence": {
+          "body_anatomical": 14,
+          "spiritual_consciousness": 9,
+          "containment_boundary": 2,
+          "integration_unity": 14,
+          "perception_sight": 26,
+          "emotion_peace": 8,
+          "destruction_decay": 14,
+          "emotion_fear": 4,
+          "emotion_anger": 3,
+          "duality_conflict": 2
+        },
+        "unique_word_count": 595
+      },
+      "Lateralus": {
+        "songs": [
+          "Lateralus",
+          "Schism",
+          "Parabola",
+          "The Grudge",
+          "The Patient",
+          "Reflection",
+          "Parabol",
+          "Ticks & Leeches",
+          "Faaip de Oiad",
+          "Disposition"
+        ],
+        "total_words": 2171,
+        "unique_words": null,
+        "avg_word_count": 217.1,
+        "thematic_presence": {
+          "body_anatomical": 21,
+          "transformation": 21,
+          "spiritual_consciousness": 17,
+          "integration_unity": 11,
+          "perception_sight": 27,
+          "emotion_peace": 11,
+          "containment_boundary": 2,
+          "destruction_decay": 2,
+          "duality_conflict": 1
+        },
+        "unique_word_count": 539
+      },
+      "10,000 Days": {
+        "songs": [
+          "The Pot",
+          "10,000 Days (Wings, Pt. 2)",
+          "Rosetta Stoned",
+          "Right in Two",
+          "Vicarious",
+          "Jambi",
+          "Wings For Marie, Pt. 1",
+          "Lost Keys (Blame Hofmann)",
+          "Intension"
+        ],
+        "total_words": 2805,
+        "unique_words": null,
+        "avg_word_count": 311.6666666666667,
+        "thematic_presence": {
+          "body_anatomical": 38,
+          "transformation": 1,
+          "spiritual_consciousness": 26,
+          "destruction_decay": 9,
+          "integration_unity": 27,
+          "perception_sight": 22,
+          "containment_boundary": 3,
+          "duality_conflict": 29,
+          "technology_mechanical": 2,
+          "emotion_anger": 1,
+          "emotion_peace": 1
+        },
+        "unique_word_count": 744
+      },
+      "Fear Inoculum": {
+        "songs": [
+          "Fear Inoculum",
+          "Pneuma",
+          "Invincible",
+          "7empest",
+          "Descending",
+          "Culling Voices",
+          "Legion Inoculant"
+        ],
+        "total_words": 1158,
+        "unique_words": null,
+        "avg_word_count": 165.42857142857142,
+        "thematic_presence": {
+          "spiritual_consciousness": 16,
+          "perception_sight": 2,
+          "emotion_fear": 5,
+          "body_anatomical": 11,
+          "transformation": 2,
+          "containment_boundary": 4,
+          "integration_unity": 12,
+          "duality_conflict": 1,
+          "destruction_decay": 1,
+          "emotion_peace": 10
+        },
+        "unique_word_count": 376
+      },
+      "Opiate": {
+        "songs": [
+          "Opiate",
+          "Hush",
+          "Sweat",
+          "Part of Me"
+        ],
+        "total_words": 1028,
+        "unique_words": null,
+        "avg_word_count": 257.0,
+        "thematic_presence": {
+          "body_anatomical": 9,
+          "spiritual_consciousness": 8,
+          "integration_unity": 4,
+          "perception_sight": 8,
+          "destruction_decay": 1
+        },
+        "unique_word_count": 203
+      },
+      "Salival": {
+        "songs": [
+          "Maynard’s Dick",
+          "No Quarter",
+          "Message to Harry Manback II",
+          "L.A. Municipal Court"
+        ],
+        "total_words": 1110,
+        "unique_words": null,
+        "avg_word_count": 277.5,
+        "thematic_presence": {
+          "perception_sight": 2,
+          "spiritual_consciousness": 2,
+          "destruction_decay": 2,
+          "integration_unity": 6,
+          "body_anatomical": 3
+        },
+        "unique_word_count": 311
+      },
+      "Unknown": {
+        "songs": [
+          "Opiate² (Squared)",
+          "Sober (Album Version)",
+          "Demon Cleaner",
+          "Calling Dr. Love",
+          "Prison Sex (extended live)",
+          "Revolution",
+          "Ænema [Demo]",
+          "Spasm",
+          "Stinkfist Live",
+          "To the icicle"
+        ],
+        "total_words": 2843,
+        "unique_words": null,
+        "avg_word_count": 284.3,
+        "thematic_presence": {
+          "body_anatomical": 25,
+          "spiritual_consciousness": 18,
+          "perception_sight": 27,
+          "integration_unity": 12,
+          "emotion_anger": 1,
+          "containment_boundary": 2,
+          "destruction_decay": 4,
+          "emotion_fear": 1,
+          "emotion_peace": 4,
+          "technology_mechanical": 2,
+          "transformation": 2,
+          "duality_conflict": 1
+        },
+        "unique_word_count": 561
+      },
+      "72826": {
+        "songs": [
+          "Jerk-Off",
+          "Cold and Ugly"
+        ],
+        "total_words": 327,
+        "unique_words": null,
+        "avg_word_count": 163.5,
+        "thematic_presence": {
+          "body_anatomical": 6,
+          "spiritual_consciousness": 2,
+          "containment_boundary": 3
+        },
+        "unique_word_count": 107
+      },
+      "Prison Sex - Single": {
+        "songs": [
+          "Prison Sex (Radio Edit)"
+        ],
+        "total_words": 314,
+        "unique_words": null,
+        "avg_word_count": 314.0,
+        "thematic_presence": {
+          "body_anatomical": 10,
+          "spiritual_consciousness": 2,
+          "containment_boundary": 2,
+          "integration_unity": 4,
+          "perception_sight": 8,
+          "emotion_peace": 2
+        },
+        "unique_word_count": 114
+      }
+    }
+  },
+  "predictions": {
+    "title": "Augment the Flesh",
+    "predicted_approach": {
+      "most_likely_interpretation": "Transhumanism meets Spiritual Transcendence",
+      "reasoning": [
+        "Tool historically merges physical and metaphysical",
+        "Body-as-vessel metaphor is recurring theme",
+        "Technology seen as tool for consciousness expansion",
+        "Likely explores boundary between human and enhanced"
+      ],
+      "emotional_trajectory": "Contemplative to transcendent (Fear Inoculum pattern)",
+      "probable_narrative": "Journey from limitation → augmentation → integration → transcendence"
+    },
+    "likely_vocabulary": {
+      "flesh_associated_words": [
+        [
+          "blood",
+          6
+        ],
+        [
+          "spirit",
+          3
+        ],
+        [
+          "bound",
+          2
+        ],
+        [
+          "one",
+          1
+        ],
+        [
+          "pneuma",
+          1
+        ]
+      ],
+      "transformation_vocabulary": [],
+      "body_terms_frequency": {
+        "skin": 8,
+        "muscle": 1,
+        "finger": 16,
+        "body": 15,
+        "hands": 15,
+        "eye": 33,
+        "fingers": 1,
+        "eyes": 35,
+        "arms": 4,
+        "hand": 15,
+        "heart": 6,
+        "brain": 1,
+        "blood": 23,
+        "flesh": 10,
+        "bone": 1,
+        "arm": 1
+      }
+    },
+    "thematic_framework": {
+      "primary_theme": "Body/Technology Interface",
+      "relevant_categories": {
+        "body_anatomical": 185,
+        "transformation": 35,
+        "technology_mechanical": 4,
+        "spiritual_consciousness": 116
+      },
+      "interpretation": "Based on thematic patterns, Tool would likely explore augmentation as both physical transformation and consciousness expansion, not purely mechanical."
+    },
+    "structural_predictions": {
+      "title_repetition_likelihood": "47.1%",
+      "likely_repeats_title": false,
+      "predicted_pov": "First person (based on modern Tool style)",
+      "predicted_length": "10+ minutes (consistent with Fear Inoculum era)",
+      "predicted_structure": "Extended build, minimal traditional verse/chorus"
+    }
+  }
+}
